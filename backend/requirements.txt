@@ -1,0 +1,10 @@
+fastapi
+uvicorn[standard]
+httpx
+python-jose[cryptography]
+supabase
+google-generativeai
+pydantic
+pydantic-settings
+python-dotenv
+mangum
